@@ -35,8 +35,8 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `6c5eb34c52` | em dic |  | example in the note for: ¿cómo te llamas? |  |
 | `b6b8415d3c` | em dic… | am dik… | me llamo… |  |
 | `1763f02b99` | molt de gust | mol da gust | mucho gusto |  |
-| `d10d864f31` | benvingut! | bam-bin-GUT! | ¡{>bienvenido/bienvenida}! (to a man) |  |
-| `d081f6f956` | benvinguda! | bam-bin-GU-da! | ¡{>bienvenido/bienvenida}! (to a woman) |  |
+| `d10d864f31` | benvingut! | bam-bin-GUT! | ¡bienvenido! (to a man) |  |
+| `d081f6f956` | benvinguda! | bam-bin-GU-da! | ¡bienvenida! (to a woman) |  |
 | `d0df6bd963` | adéu | a-DEU | adiós |  |
 | `cf9440f4c8` | adéu, bon dia |  | example in the note for: adiós |  |
 | `4add1a86e0` | fins després | fins das-PRES | hasta luego |  |
@@ -48,7 +48,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `900c4943f9` | molt bé. com et dius? | mol be. kom at dius? | conversation: Muy bien. ¿Cómo te llamas? |  |
 | `aa02fa6846` | molt de gust! d'on ets? | mol da gust! don ets? | conversation: ¡Mucho gusto! ¿De dónde eres? |  |
 | `03d06b0825` | vinc de Mèxic. és el primer cop que vinc a Catalunya. | bink da MÈK-sik. es al pri-ME kòp ka bink a ka-ta-LU-ña. | conversation: Vengo de México. Es mi primera vez en Cataluña. |  |
-| `e5dd5e9e1d` | de debò? benvingut! | da da-BÒ? bam-bin-GUT! | conversation: ¿De verdad? ¡{>Bienvenido/Bienvenida}! |  |
+| `e5dd5e9e1d` | de debò? benvingut! | da da-BÒ? bam-bin-GUT! | conversation: ¿De verdad? ¡Bienvenido! |  |
 | `dde032b7df` | gràcies! molt de gust. | GRA-si-as! mol da gust. | conversation: ¡Gracias! Mucho gusto. |  |
 | `cbfa935e3f` | adéu, fins després! | a-DEU, fins das-PRES! | conversation: ¡Adiós, hasta luego! |  |
 | `d7660b8255` | adéu! | a-DEU! | conversation: ¡Adiós! |  |
@@ -235,9 +235,9 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `d2763c36a4` | el menú, si us plau | al ma-NU, si us plau | el menú, por favor |  |
 | `a3a243a654` | menú del dia |  | example in the note for: el menú, por favor |  |
 | `922c90e226` | què em recomanes? | kè am rra-ku-MA-nas? | ¿qué me recomiendas? |  |
-| `8eb326c879` | soc vegetariana | sok ba-zha-ta-ri-A-na | soy {vegetariano/vegetariana} |  |
-| `6a20e25637` | soc al·lèrgica a les nous | sok a-LÈR-zhi-ka a las nòus | soy {alérgico/alérgica} a las nueces |  |
-| `2d601b9328` | al·lèrgic |  | example in the note for: soy {alérgico/alérgica} a las nueces |  |
+| `8eb326c879` | soc vegetariana | sok ba-zha-ta-ri-A-na | soy vegetariana |  |
+| `6a20e25637` | soc al·lèrgica a les nous | sok a-LÈR-zhi-ka a las nòus | soy alérgica a las nueces |  |
+| `2d601b9328` | al·lèrgic |  | example in the note for: soy alérgica a las nueces |  |
 | `53c5fc900a` | pa amb tomàquet | pa am tu-MA-kat | pan con tomate |  |
 | `8d973cfd9d` | una copa de vi negre | U-na KO-pa da bi NE-gra | una copa de vino tinto |  |
 | `816a4b21bd` | vi negre |  | example in the note for: una copa de vino tinto |  |
@@ -246,10 +246,10 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `dc0219e586` | una crema catalana | U-na KRE-ma ka-ta-LA-na | una crema catalana |  |
 | `ab934a5364` | bon profit | bon pru-FIT | buen provecho |  |
 | `bdd1d08453` | és boníssim | es bu-NI-sim | está buenísimo |  |
-| `6062c776b7` | estic tipa | as-TIK TI-pa | estoy {lleno/llena} |  |
+| `6062c776b7` | estic tipa | as-TIK TI-pa | estoy llena |  |
 | `fb3f3cdbe9` | el menú, si us plau. | al ma-NU, si us plau. | conversation: El menú, por favor. |  |
 | `58c37f7c2c` | aquí el tens. què vols? | a-KI al tens. kè bòls? | conversation: Aquí lo tienes. ¿Qué quieres? |  |
-| `3d608a3098` | pa amb tomàquet. soc vegetariana. | pa am tu-MA-kat. sok ba-zha-ta-ri-A-na. | conversation: Pan con tomate. Soy {vegetariano/vegetariana}. |  |
+| `3d608a3098` | pa amb tomàquet. soc vegetariana. | pa am tu-MA-kat. sok ba-zha-ta-ri-A-na. | conversation: Pan con tomate. Soy vegetariana. |  |
 | `e13c620afc` | i una copa de vi negre? | i U-na KO-pa da bi NE-gra? | conversation: ¿Y una copa de vino tinto? |  |
 | `c06415797b` | sí, perfecte. bon profit! | si, par-FÈK-ta. bon pru-FIT! | conversation: Sí, perfecto. ¡Buen provecho! |  |
 | `189965d98a` | bon profit! t'agrada? | bon pru-FIT! ta-GRA-da? | conversation: ¡Buen provecho! ¿Te gusta? |  |
@@ -384,10 +384,10 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Catalán | Guía | Significado | Recorded |
 |---|---|---|---|---|
-| `0d935dbe79` | soc mexicana | sok mak-si-KA-na | soy {mexicano/mexicana} |  |
-| `de69591a5f` | soc colombiana |  | example in the note for: soy {mexicano/mexicana} |  |
-| `ea92a2e9fc` | soc argentina |  | example in the note for: soy {mexicano/mexicana} |  |
-| `9adea4af09` | soc espanyola |  | example in the note for: soy {mexicano/mexicana} |  |
+| `0d935dbe79` | soc mexicana | sok mak-si-KA-na | soy mexicana |  |
+| `de69591a5f` | soc colombiana |  | example in the note for: soy mexicana |  |
+| `ea92a2e9fc` | soc argentina |  | example in the note for: soy mexicana |  |
+| `9adea4af09` | soc espanyola |  | example in the note for: soy mexicana |  |
 | `e83368397f` | d'on ets? | don ets? | ¿de dónde eres? |  |
 | `d7f2522ade` | vinc de Mèxic | bink da MÈK-sik | vengo de México |  |
 | `57cab88941` | on vius? | on bius? | ¿dónde vives? |  |
@@ -396,10 +396,10 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `0433283e04` | de què treballes? | da kè tra-BA-llas? | ¿en qué trabajas? |  |
 | `ac7545cd42` | soc estudiant | sok as-tu-di-AN | soy estudiante |  |
 | `6f13105448` | treballo en una oficina | tra-BA-llu an U-na u-fi-SI-na | trabajo en una oficina |  |
-| `02f17d290d` | estic casada | as-TIK ka-ZA-da | estoy {casado/casada} |  |
+| `02f17d290d` | estic casada | as-TIK ka-ZA-da | estoy casada |  |
 | `f2d1c23584` | estic aprenent català | as-TIK a-pra-NEN ka-ta-LA | estoy aprendiendo catalán |  |
 | `a8fa75a9fc` | és el primer cop que vinc a Catalunya | es al pri-ME kòp ka bink a ka-ta-LU-ña | es mi primera vez en Cataluña |  |
-| `03beb6b106` | soc mexicana, però ara visc a Barcelona. | sok mak-si-KA-na, pa-RÒ A-ra bisk a bar-sa-LO-na. | conversation: Soy {mexicano/mexicana}, pero ahora vivo en Barcelona. |  |
+| `03beb6b106` | soc mexicana, però ara visc a Barcelona. | sok mak-si-KA-na, pa-RÒ A-ra bisk a bar-sa-LO-na. | conversation: Soy mexicana, pero ahora vivo en Barcelona. |  |
 | `3b71194525` | treballo en una oficina. i tu? | tra-BA-llu an U-na u-fi-SI-na. i tu? | conversation: Trabajo en una oficina. ¿Y tú? |  |
 | `eb679f4147` | soc estudiant. parles molt bé el català! | sok as-tu-di-AN. PAR-las mol be al ka-ta-LA! | conversation: Soy estudiante. ¡Hablas muy bien catalán! |  |
 | `b852ced203` | gràcies! estic aprenent català. | GRA-si-as! as-TIK a-pra-NEN ka-ta-LA. | conversation: ¡Gracias! Estoy aprendiendo catalán. |  |
@@ -429,7 +429,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `7cb32b824d` | que bonic! qui és? | ka bu-NIK! ki es? | conversation: ¡Qué bonito! ¿Quién es? |  |
 | `e8e718dce6` | és el meu germà. i aquí, els meus pares. | es al mèu zhar-MA. i a-KI, als mèus PA-ras. | conversation: Es mi hermano. Y aquí, mis papás. |  |
 | `4ac17b8804` | sí, dos: un fill i una filla. i tu? | si, dos: un fill i U-na FI-lla. i tu? | conversation: Sí, dos: un hijo y una hija. ¿Y tú? |  |
-| `6e4af60e44` | encara no. estic casada. | an-KA-ra no. as-TIK ka-ZA-da. | conversation: Todavía no. Estoy {casado/casada}. |  |
+| `6e4af60e44` | encara no. estic casada. | an-KA-ra no. as-TIK ka-ZA-da. | conversation: Todavía no. Estoy casada. |  |
 
 ## Unidad 16 · El tiempo libre
 
@@ -529,20 +529,20 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Catalán | Guía | Significado | Recorded |
 |---|---|---|---|---|
-| `8425954bca` | estic cansada | as-TIK kan-SA-da | estoy {cansado/cansada} |  |
-| `1fccc01b15` | estàs cansat? | as-TAS kan-SAT? | ¿estás {>cansado/cansada}? (to a man) |  |
-| `58735b2a39` | estàs cansada? | as-TAS kan-SA-da? | ¿estás {>cansado/cansada}? (to a woman) |  |
-| `7635a7d5c5` | estic contenta | as-TIK kun-TEN-ta | estoy {contento/contenta} |  |
+| `8425954bca` | estic cansada | as-TIK kan-SA-da | estoy cansada |  |
+| `1fccc01b15` | estàs cansat? | as-TAS kan-SAT? | ¿estás cansado? (to a man) |  |
+| `58735b2a39` | estàs cansada? | as-TAS kan-SA-da? | ¿estás cansada? (to a woman) |  |
+| `7635a7d5c5` | estic contenta | as-TIK kun-TEN-ta | estoy contenta |  |
 | `1ae4860f55` | estic trista | as-TIK TRIS-ta | estoy triste |  |
-| `74d663fc6f` | estic preocupada | as-TIK pra-u-ku-PA-da | estoy {preocupado/preocupada} |  |
-| `9112836e9f` | estic avorrida | as-TIK a-bu-RRI-da | estoy {aburrido/aburrida} |  |
+| `74d663fc6f` | estic preocupada | as-TIK pra-u-ku-PA-da | estoy preocupada |  |
+| `9112836e9f` | estic avorrida | as-TIK a-bu-RRI-da | estoy aburrida |  |
 | `5d05c18378` | en tinc moltes ganes | an tink MOL-tas GA-nas | tengo muchas ganas |  |
 | `3ce74ded33` | tot bé? | tot be? | ¿todo bien? |  |
 | `26add603b1` | què passa? | kè PA-sa? | ¿qué pasa? |  |
 | `c71e5c3f9d` | no et preocupis | no at pra-u-KU-pis | no te preocupes |  |
 | `55b5f5ba6a` | et trobo a faltar | at TRÒ-bu a fal-TA | te extraño |  |
 | `692f1da4b9` | tot bé? què passa? | tot be? kè PA-sa? | conversation: ¿Todo bien? ¿Qué pasa? |  |
-| `b6c664a2ba` | estic cansada, i estic preocupada. | as-TIK kan-SA-da, i as-TIK pra-u-ku-PA-da. | conversation: Estoy {cansado/cansada}, y estoy {preocupado/preocupada}. |  |
+| `b6c664a2ba` | estic cansada, i estic preocupada. | as-TIK kan-SA-da, i as-TIK pra-u-ku-PA-da. | conversation: Estoy cansada, y estoy preocupada. |  |
 | `e065c9bce3` | la meva mare està malalta. | la ME-ba MA-ra as-TA ma-LAL-ta. | conversation: Mi mamá está enferma. |  |
 | `d4eeda367c` | em sap greu. no et preocupis. | am sap greu. no at pra-u-KU-pis. | conversation: Lo siento. No te preocupes. |  |
 | `898396cd0a` | gràcies. et trobo a faltar. | GRA-si-as. at TRÒ-bu a fal-TA. | conversation: Gracias. Te extraño. |  |
@@ -563,7 +563,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `568c9743b8` | trucar |  | example in the note for: ¡llamen a una ambulancia! |  |
 | `8723dc836f` | auxili! | auk-SI-li! | ¡auxilio! |  |
 | `f82ed10bfd` | ajuda! |  | example in the note for: ¡auxilio! |  |
-| `bf5bc73019` | estic malalta | as-TIK ma-LAL-ta | estoy {enfermo/enferma} |  |
+| `bf5bc73019` | estic malalta | as-TIK ma-LAL-ta | estoy enferma |  |
 | `ffacfa15d6` | tinc febre | tink FE-bra | tengo fiebre |  |
 | `91b53dce51` | que et milloris! | ka at mi-LLO-ris! | ¡que te mejores! |  |
 | `57520fb859` | bon dia, digui. | bon DI-a, DI-gui. | conversation: Buenos días, dígame. |  |
@@ -590,7 +590,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `a99572f74c` | ja parlarem! | zha par-la-REM! | ¡hablamos! |  |
 | `3ba2f56af7` | hola! soc jo. em sents? | Ò-la! sok zhò. am sens? | conversation: ¡Hola! Soy yo. ¿Me oyes? |  |
 | `709c29e7e1` | qui és? no et sento. | ki es? no at SEN-tu. | conversation: ¿Quién habla? No te oigo. |  |
-| `4ec7e12f82` | soc jo, la teva amiga! | sok zhò, la TE-ba a-MI-ga! | conversation: ¡Soy yo, tu {amigo/amiga}! |  |
+| `4ec7e12f82` | soc jo, la teva amiga! | sok zhò, la TE-ba a-MI-ga! | conversation: ¡Soy yo, tu amiga! |  |
 | `29369b3467` | ah, perdó! m'he quedat sense bateria. et truco més tard. | a, par-DO! me ka-DAT SEN-sa ba-ta-RI-a. at TRU-ku mes tart. | conversation: ¡Ah, perdón! Me quedé sin batería. Te llamo más tarde. |  |
 | `d6933303f1` | millor: envia'm un missatge. | mi-LLO: am-BI-am un mi-SA-dzha. | conversation: Mejor: mándame un mensaje. |  |
 | `046198112d` | d'acord. ja parlarem! | da-KORT. zha par-la-REM! | conversation: Está bien. ¡Hablamos! |  |
@@ -633,7 +633,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `f4d65167ab` | si Déu vol | si deu bòl | si Dios quiere |  |
 | `140aca3726` | la pau sigui amb tu | la pau SI-gui am tu | la paz sea contigo |  |
 | `3eadf96263` | amén | a-MEN | amén |  |
-| `3aa8cc07f1` | benvingut! és el primer cop que vens? | bam-bin-GUT! es al pri-ME kòp ka bens? | conversation: ¡{>Bienvenido/Bienvenida}! ¿Es la primera vez que vienes? |  |
+| `3aa8cc07f1` | benvingut! és el primer cop que vens? | bam-bin-GUT! es al pri-ME kòp ka bens? | conversation: ¡Bienvenido! ¿Es la primera vez que vienes? |  |
 | `6e42e5cf0e` | sí. a casa, els diumenges vaig a l'església. | si. a KA-za, als diu-MEN-zhas bach a las-GLE-zi-a. | conversation: Sí. En casa voy a la iglesia los domingos. |  |
 | `dab8c75a5e` | que bé! llegeixes la Bíblia? | ka be! lla-ZHE-shas la BI-bli-a? | conversation: ¡Qué bien! ¿Lees la Biblia? |  |
 | `6b63b8feea` | sí, cada dia. crec en Déu. | si, KA-da DI-a. krek an deu. | conversation: Sí, cada día. Creo en Dios. |  |
@@ -903,7 +903,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 |---|---|---|---|---|
 | `30b08d6e07` | m'agrada, però és car | ma-GRA-da, pa-RÒ es kar | me gusta, pero es caro |  |
 | `bf95ec5111` | però |  | example in the note for: me gusta, pero es caro |  |
-| `bbfbc37281` | em quedo a casa perquè estic cansada | am KE-du a KA-za par-KÈ as-TIK kan-SA-da | me quedo en casa porque estoy {cansado/cansada} |  |
+| `bbfbc37281` | em quedo a casa perquè estic cansada | am KE-du a KA-za par-KÈ as-TIK kan-SA-da | me quedo en casa porque estoy cansada |  |
 | `fcebb81de2` | si plou, em quedo a casa | si plou, am KE-du a KA-za | si llueve, me quedo en casa |  |
 | `86b6465024` | així que | a-SHI ka | así que, por lo tanto |  |
 | `906e1dca18` | jo també | zhò tam-BE | yo también |  |
@@ -915,7 +915,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `67e7bc9ac0` | sortim aquesta nit? | sur-TIM a-KES-ta nit? | conversation: ¿Salimos esta noche? |  |
 | `915db5fb9a` | si plou, em quedo a casa. | si plou, am KE-du a KA-za. | conversation: Si llueve, me quedo en casa. |  |
 | `a19465d00f` | plou, però anem al cinema! | plou, pa-RÒ a-NEM al si-NE-ma! | conversation: ¡Llueve, pero vamos al cine! |  |
-| `d19a8d6402` | m'agrada el cinema, però estic cansada. | ma-GRA-da al si-NE-ma, pa-RÒ as-TIK kan-SA-da. | conversation: Me gusta el cine, pero estoy {cansado/cansada}. |  |
+| `d19a8d6402` | m'agrada el cinema, però estic cansada. | ma-GRA-da al si-NE-ma, pa-RÒ as-TIK kan-SA-da. | conversation: Me gusta el cine, pero estoy cansada. |  |
 | `6e552e022f` | jo també. doncs ens quedem a casa! | zhò tam-BE. donks ans ka-DEM a KA-za! | conversation: Yo también. ¡Entonces nos quedamos en casa! |  |
 
 ## Unidad 37 · Ya, nunca, todavía
