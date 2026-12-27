@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 796 recorded so far.
+For a woman: these are the forms a woman says. 0 of 829 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -996,3 +996,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `31017a7226` | fred | frèt | name of d (letter) |  |
 | `320d1a474a` | retard | rra-TART | example for d: retraso |  |
 | `623aeb8c53` | hora | Ò-ra | example for h: hora |  |
+
+## Short texts
+
+| File name | Catalán | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `1ea6bf6d87` | obert | u-BÈRT | Letreros en la calle: Abierto |  |
+| `6c9493e6fb` | avui tancat | a-BUI tan-KAT | Letreros en la calle: Cerrado hoy |  |
+| `d7fcbd22b2` | sortida | sur-TI-da | Letreros en la calle: Salida |  |
+| `795a103517` | lavabo | la-BA-bu | Letreros en la calle: Baño |  |
+| `d058c2e161` | farmàcia | far-MA-si-a | Letreros en la calle: Farmacia |  |
+| `369683a9cc` | hola! em dic Marta. | Ò-la! am dik MAR-ta. | Marta se presenta: ¡Hola! Me llamo Marta. |  |
+| `e2557f263a` | visc a Barcelona. | bisk a bar-sa-LO-na. | Marta se presenta: Vivo en Barcelona. |  |
+| `8cbd5c48c9` | tinc trenta anys i soc professora. | tink TREN-ta añs i sok pru-fa-SO-ra. | Marta se presenta: Tengo treinta años y soy maestra. |  |
+| `09ac2c2fda` | estic casada i tinc dos fills. | as-TIK ka-ZA-da i tink dos fills. | Marta se presenta: Estoy casada y tengo dos hijos. |  |
+| `6304eff729` | m'agrada la música. | ma-GRA-da la MU-zi-ka. | Marta se presenta: Me gusta la música. |  |
+| `29959bd8cc` | si us plau, ves al mercat. | si us plau, bes al mar-KAT. | La lista de compras: Por favor, ve al mercado. |  |
+| `5b4790404f` | necessitem pa, llet i ous. | na-sa-si-TEM pa, llet i òus. | La lista de compras: Necesitamos pan, leche y huevos. |  |
+| `cf04ee1fa7` | i un quilo de tomàquets. | i un KI-lu da tu-MA-kats. | La lista de compras: Y un kilo de tomates. |  |
+| `a4f30ad21e` | no compris peix: és massa car. | no KOM-pris pesh: es MA-sa kar. | La lista de compras: No compres pescado: es demasiado caro. |  |
+| `1d4555fdc0` | gràcies! fins aquesta nit. | GRA-si-as! fins a-KES-ta nit. | La lista de compras: ¡Gracias! Nos vemos esta noche. |  |
+| `6e5e2e91f0` | hola! ara soc a Girona. | Ò-la! A-ra sok a zhi-RO-na. | Un mensaje desde Gerona: ¡Hola! Ahora estoy en Gerona. |  |
+| `8d4cadceb7` | és el primer cop que vinc aquí, i és molt bonic. | es al pri-ME kòp ka bink a-KI, i es mol bu-NIK. | Un mensaje desde Gerona: Es mi primera vez aquí, y es muy bonito. |  |
+| `adcb1009c2` | ahir vaig anar al museu. | a-I bach a-NA al mu-ZÈU. | Un mensaje desde Gerona: Ayer fui al museo. |  |
+| `989594b298` | el menjar és molt bo, i és barat. | al man-ZHA es mol bò, i es ba-RAT. | Un mensaje desde Gerona: La comida es muy buena y es barata. |  |
+| `de5599025f` | demà plourà, així que em quedo a l'hotel. | da-MA plou-RA, a-SHI ka am KE-du a lu-TÈL. | Un mensaje desde Gerona: Mañana va a llover, así que me quedo en el hotel. |  |
+| `6717416708` | et trobo a faltar! | at TRÒ-bu a fal-TA! | Un mensaje desde Gerona: ¡Te extraño! |  |
+| `721350e6bb` | hola, amor! com estàs avui? | Ò-la, a-MOR! kom as-TAS a-BUI? | Un mensaje de la abuela: ¡Hola, mi amor! ¿Cómo estás hoy? |  |
+| `11043789a9` | la teva mare diu que tens febre. | la TE-ba MA-ra diu ka tens FE-bra. | Un mensaje de la abuela: Tu mamá dice que tienes fiebre. |  |
+| `6a436c9d25` | pren te i dorm molt. | pren te i dorm mol. | Un mensaje de la abuela: Toma té y duerme mucho. |  |
+| `5ba4539575` | demà no vagis a la feina. | da-MA no BA-zhis a la FEI-na. | Un mensaje de la abuela: No vayas al trabajo mañana. |  |
+| `a2f35b0d3f` | prego per tu. | PRE-gu par tu. | Un mensaje de la abuela: Estoy orando por ti. |  |
+| `d6068cce1e` | que et milloris! que Déu et beneeixi! | ka at mi-LLO-ris! ka deu at ba-na-È-shi! | Un mensaje de la abuela: Que te mejores pronto. ¡Dios te bendiga! |  |
+| `62ab1041be` | un dia, la Laia va anar al mercat. | un DI-a, la LA-ia ba a-NA al mar-KAT. | La billetera perdida: Un día, Laia fue al mercado. |  |
+| `ddfd1b1596` | de sobte va dir: "on és la meva cartera?" | da SOP-ta ba di: "on es la ME-ba kar-TE-ra?" | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `371fe02f6f` | estava molt preocupada. | as-TA-ba mol pra-u-ku-PA-da. | La billetera perdida: Estaba muy preocupada. |  |
+| `bd94a842c0` | un home va dir: "és la seva cartera?" | un Ò-ma ba di: "es la SE-ba kar-TE-ra?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `3e28c6d8f0` | "sí! gràcies!", va dir la Laia. | "si! GRA-si-as!", ba di la LA-ia. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Laia. |  |
+| `b616ff2588` | al final estava contenta. "gràcies a Déu!" | al fi-NAL as-TA-ba kun-TEN-ta. "GRA-si-as a deu!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |

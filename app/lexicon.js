@@ -646,3 +646,26 @@ return {
   "wifi": L("wifi", ["wifi"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "sortida": { en: "salida", match: ["salida"] },
+  "Marta": { en: "Marta (un nombre)", match: ["marta"] },
+  "professora": { en: "profesora", match: [] },
+  "música": { en: "música", match: ["música"] },
+  "molta": { en: "mucha", match: ["mucha"] },
+  "ves": { en: "ve, anda", match: ["ve"] },
+  "necessitem": { en: "necesitamos", match: ["necesitamos"] },
+  "ous": { en: "huevos", match: ["huevos"] },
+  "compris": { en: "(no) compres", match: ["compres"] },
+  "peix": { en: "pescado", match: ["pescado"] },
+  "amor": { en: "amor", match: ["amor"] },
+  "pren": { en: "toma", match: ["toma"] },
+  "te": { en: "té", match: ["té"] },
+  "dorm": { en: "duerme", match: ["duerme"] },
+  "vagis": { en: "(no) vayas", match: ["vayas"] },
+  "Laia": { en: "Laia (un nombre)", match: ["laia"] },
+  "estava": { en: "estaba", match: ["estaba"] },
+  "home": { en: "un hombre", match: ["un hombre"] },
+  "seva": { en: "su", match: [] },
+});

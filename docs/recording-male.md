@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 796 recorded so far.
+For a man: these are the forms a man says. 0 of 812 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -996,3 +996,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `31017a7226` | fred | frèt | name of d (letter) |  |
 | `320d1a474a` | retard | rra-TART | example for d: retraso |  |
 | `623aeb8c53` | hora | Ò-ra | example for h: hora |  |
+
+## Short texts
+
+| File name | Catalán | Guía | Significado | Recorded |
+|---|---|---|---|---|
+| `1ea6bf6d87` | obert | u-BÈRT | Letreros en la calle: Abierto |  |
+| `6c9493e6fb` | avui tancat | a-BUI tan-KAT | Letreros en la calle: Cerrado hoy |  |
+| `d7fcbd22b2` | sortida | sur-TI-da | Letreros en la calle: Salida |  |
+| `795a103517` | lavabo | la-BA-bu | Letreros en la calle: Baño |  |
+| `d058c2e161` | farmàcia | far-MA-si-a | Letreros en la calle: Farmacia |  |
+| `16e8748d26` | hola! perdó, faig tard. | Ò-la! par-DO, fach tart. | Un amigo que llega tarde: ¡Hola! Perdón, voy tarde. |  |
+| `c58e6db864` | plou molt. | plou mol. | Un amigo que llega tarde: Está lloviendo mucho. |  |
+| `4218d22b03` | soc a l'autobús. | sok a lau-tu-BUS. | Un amigo que llega tarde: Estoy en el autobús. |  |
+| `2a82e37490` | en deu minuts soc al cafè. | an dèu mi-NUTS sok al ka-FÈ. | Un amigo que llega tarde: Llego al café en diez minutos. |  |
+| `b9a18e648d` | tinc molta gana! fins després! | tink MOL-ta GA-na! fins das-PRES! | Un amigo que llega tarde: ¡Tengo mucha hambre! ¡Nos vemos pronto! |  |
+| `62ab1041be` | un dia, la Laia va anar al mercat. | un DI-a, la LA-ia ba a-NA al mar-KAT. | La billetera perdida: Un día, Laia fue al mercado. |  |
+| `ddfd1b1596` | de sobte va dir: "on és la meva cartera?" | da SOP-ta ba di: "on es la ME-ba kar-TE-ra?" | La billetera perdida: De repente dijo: «¿Dónde está mi billetera?». |  |
+| `371fe02f6f` | estava molt preocupada. | as-TA-ba mol pra-u-ku-PA-da. | La billetera perdida: Estaba muy preocupada. |  |
+| `bd94a842c0` | un home va dir: "és la seva cartera?" | un Ò-ma ba di: "es la SE-ba kar-TE-ra?" | La billetera perdida: Un hombre dijo: «¿Esta es tu billetera?». |  |
+| `3e28c6d8f0` | "sí! gràcies!", va dir la Laia. | "si! GRA-si-as!", ba di la LA-ia. | La billetera perdida: «¡Sí! ¡Gracias!», dijo Laia. |  |
+| `b616ff2588` | al final estava contenta. "gràcies a Déu!" | al fi-NAL as-TA-ba kun-TEN-ta. "GRA-si-as a deu!" | La billetera perdida: Al final estaba feliz. «¡Gracias a Dios!». |  |
